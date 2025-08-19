@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goshika's Portfolio</title>
+          <link rel="icon" type="image/x-icon" href="gu.png">
+
+  <meta name="description" content="Personal all-in-one website: projects, research, blogs, videos, mentorship, and more." />
+  <link rel="stylesheet" href="styles.css" />
+
+ <style>
+    /* --- the ONLY CSS you need for the trail --- */
+    #sprinkle-layer{
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+    }
+    .sprinkle{
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      animation: fade-out .10s ease-out forwards;
+    }
+    @keyframes fade-out{
+      to { opacity:0; transform:translate(-50%, -50%) scale(.3); }
+    }
+  </style>
+
+
+</head>
+<body class="theme-dark">
+
+  <div id="sprinkle-layer"></div>
+
+
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap" id="header-container">
+      <div class="brand" id="header-brand">
+        <span class="logo-dot" id="logo-dot"></span>
+        <a href="#home" class="brand-title" id="brand-title">Goshika's</a>
+      </div>
+      <nav class="site-nav" aria-label="Primary" id="site-nav">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation" id="nav-toggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navMenu">
+          <li><a href="#home" id="nav-home">Home</a></li>
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#projects" id="nav-projects">Projects</a></li>
+          <li><a href="#research" id="nav-research">Research</a></li>
+          <li><a href="#learning" id="nav-learning">Learning</a></li>
+          <li><a href="#experience" id="nav-experience">Experience</a></li>
+          <li><a href="#skills" id="nav-skills">Skills</a></li>
+          <li><a href="#internships" id="nav-internships">Internships</a></li>
+          <li><a href="#blogs" id="nav-blogs">Blogs</a></li>
+          <li><a href="#mentorship" id="nav-mentorship">Mentorship</a></li>
+          <li><a href="#collaboration" id="nav-collaboration">Collaboration</a></li>
+          <li><a href="#contact" class="btn btn-primary" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">☾</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="section hero" aria-label="Home">
+      <div class="container grid-2" id="home-container">
+        <div class="hero-text" id="hero-text">
+          <h1 class="neon-title" id="hero-title">Hi, I’m <span class="accent">Uddav Goshika</span></h1>
+          <!-- <p class="lead" id="hero-lead">Full-stack developer & AI User & Researcher. I build fast, accessible, and delightful products.</p> -->
+<p id="typed-text" class="text-gray-300 mt-2"></p>
+
+
+
+          <div class="cta-row" id="hero-cta-row">
+            <a href="#projects" class="btn btn-primary glow" id="hero-see-projects">See Projects</a>
+            <a href="Uddav_Resume.pdf"  download=" " class="btn btn-secondary" id="hero-collaborate">Download Resume</a>
+          </div>
+          <ul class="meta" id="hero-meta">
+            <li id="hero-location">📍 Hyderabad, India</li>
+            <li id="hero-email">✉️ shivauddav187@gmail.com</li>
+            <li id="hero-links">🔗 <a href="https://www.linkedin.com/in/goshikauddav/" rel="noopener" id="hero-linkedin">LinkedIn</a> · <a href="https://github.com/uddavgoshika" rel="noopener" id="hero-github">GitHub</a> · <a href="https://x.com/naninature7" rel="noopener" id="hero-x">X</a></li>
+          </ul>
+        </div>
+        <div class="hero-visual" id="hero-visual">
+          <div class="orb orb-cyan" id="orb-cyan"></div>
+          <div class="orb orb-magenta" id="orb-magenta"></div>
+          <div class="glasss card-3d" data-tilt id="hero-profile-card">
+
+                                  <img src="my2.jpg" alt="Your portrait" loading="lazy"  class="card-3dd" />
+
+          </div>
+
+        </div>
+      </div>
+      <button id="toTop" class="to-top" aria-label="Back to top">▲</button>
+    </section>
+
+
+  <!-- HERO ---------------------------------------------------->
+  <!-- <section id="hero" class="section">
+    <div class="container">
+      <h1>Hi, I’m <span class="accent">Uddav Goshika</span></h1>
+      <p class="lead">Full-stack developer & AI tinkerer.</p>
+      <a href="#projects" class="btn">See Projects</a>
+    </div>
+  </section> -->
+
+  <!-- ABOUT --------------------------------------------------->
+  <section id="about" class="sectionabout">
+    <div class="container narrow">
+      <h1 id="about-title">🧑‍💻 About Me</h1>
+       
+      <p id="about-intro">Hi, I’m <strong>Goshika Uddav</strong>, a B.Tech CSE Graduate passionate about software development, AI, and solving real-world problems with technology 🚀</p>
+
+        <!-- <p >
+          I’m a Java developer focused on building Scalable Robust Applications. Currently exploring
+          <strong>AI agents</strong>, <strong>RAG systems</strong>, and <strong>LLM Architecture</strong> on the web.
+        </p> -->
+        <div class="about-grid" id="about-grid">
+          <div class="glassabout" id="about-bio-card">
+         <div class="card-icon">🎯</div>  <h3 class="abouttext">Professional Summary</h3> 
+            <p id="about-bio">Motivated developer skilled in Java, SQL, and Web Development. 
+              Strong in teamwork, problem-solving, and building scalable applications.</p>
+          </div>
+          <div class="glassabout" id="about-now-card">
+            <h3 id="about-now-title">        <div class="card-icon">💡</div>             <h3 class="abouttext">Work Experience</h3></h3>
+             <p id="about-bio">Java Developer Intern at iLearn Nexus Technologies – built full-stack apps, secure systems, and collaborated in agile teams.</p>
+          </div>
+          <div class="glassabout" id="about-now-card">
+            <h3 id="about-now-title">        <div class="card-icon">🛠️</div>        <h3 class="abouttext">Skills</h3></h3>
+          <p id="about-bio">Java, JS, SpringBoot, SQL, Git/Github, Python, Machine Learning, API Integration, OOPs, Debugging, Unit Testing.</p>
+
+          </div>
+          <div class="glassabout" id="about-now-card">
+            <h3 id="about-now-title"><div class="card-icon">🏆</div>       
+
+        <h3 class="abouttext">Certifications</h3></h3>
+                         <p id="about-bio">Certified in Java (Great Learning), Machine Learning (Simplilearn), and Microsoft Azure AI Model Fine-tuning.</p>
+
+          </div>
+          <div class="glassabout" id="about-now-card">
+            <h3 id="about-now-title">        <div class="card-icon">📂</div>        <h3 class="abouttext">Projects</h3></h3>
+                         <p id="about-bio">From AI-based GPT assistants 🤖 to GAN-powered face aging 🔮, I’ve built impactful solutions tackling real-world challenges.</p>
+
+          </div>
+          <div class="glassabout" id="about-now-card">
+            <h3 id="about-now-title">        <div class="card-icon">🎓</div>        <h3 class="abouttext">Education</h3></h3>
+                        <p id="about-bio">B.Tech (CSE), Ellenki College of Engineering and Technology. Strong foundation in CS fundamentals and applied projects.</p>
+
+          </div>
+          
+        </div>
+    </div>
+
+      
+
+
+
+
+
+
+  </section>
+
+  <!-- PROJECTS ----------------------------------------------->
+  <section id="projects" class="sectionproject">
+    <div class="containerproject">
+      <h2 id="projects-title">My Projects</h2>
+        <div class="filters" role="tablist" aria-label="Project filters" id="projects-filters">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true" id="projects-filter-all">All</button>
+          <button class="chip" data-filter="ai" role="tab" id="projects-filter-ai">AI</button>
+          <button class="chip" data-filter="web" role="tab" id="projects-filter-web">Web</button>
+          <button class="chip" data-filter="research" role="tab" id="projects-filter-research">Research</button>
+        </div>
+        <div class="grid-3projects" id="projectGrid">
+          <!-- Project card -->
+          <article class="card project card-33d" data-tilt data-tags="ai web" id="project-card-1">
+            <img src="rag.jpeg" alt="Project screenshot" loading="lazy" id="project-image-1" />
+            <div class="card-body" id="project-card-body-1">
+              <h3 id="project-title-1">Private RAG GPT</h3>
+              <p id="project-description-1">Parses large repos, explains modules, suggests refactors, and draws call graphs.</p>
+              <div class="tag-row" id="project-tags-1">
+                <span class="tag" id="project-tag-1-ai">AI</span><span class="tag" id="project-tag-1-rag">RAG</span><span class="tag" id="project-tag-1-python">Python</span>
+              </div>
+              <div class="actions" id="project-actions-1">
+                <a href="#" class="btn btn-secondary" id="project-live-1">Live</a>
+                <a href="#" class="btn btn-ghost" id="project-repo-1">Repo</a>
+              </div>
+            </div>
+          </article>
+        <article class="card project card-33d" data-tilt data-tags="web" id="project-card-2">
+            <img src="ml.jpg" alt="Project screenshot" loading="lazy" id="project-image-2" />
+            <div class="card-body" id="project-card-body-2">
+              <h3 id="project-title-2">ECU Failure Detection ML Model</h3>
+              <p id="project-description-2">Accessible, glossy, neon-accented components for fast prototyping.</p>
+              <div class="tag-row" id="project-tags-2">
+                <span class="tag" id="project-tag-2-web">Web</span><span class="tag" id="project-tag-2-design">Design</span>
+              </div>
+              <div class="actions" id="project-actions-2">
+                <a href="#" class="btn btn-secondary" id="project-live-2">Live</a>
+                <a href="#" class="btn btn-ghost" id="project-repo-2">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project card-33d" data-tilt data-tags="research ai" id="project-card-3">
+            <img src="gan.jpeg" alt="Project screenshot" loading="lazy" id="project-image-3" />
+            <div class="card-body" id="project-card-body-3">
+              <h3 id="project-title-3">Real-time Face Aging using GAN"S</h3>
+              <p id="project-description-3">Lightweight agent prompts that adapt to noisy environments with minimal context.</p>
+              <div class="tag-row" id="project-tags-3">
+                <span class="tag" id="project-tag-3-research">Research</span><span class="tag" id="project-tag-3-ai">AI</span>
+              </div>
+              <div class="actions" id="project-actions-3">
+                <a href="#" class="btn btn-secondary" id="project-preprint-3">Preprint</a>
+                <a href="#" class="btn btn-ghost" id="project-slides-3">Slides</a>
+              </div>
+              
+            </div>
+          </article>
+          
+        </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH ----------------------------------------------->
+  <section id="research" class="sectionre">
+    <div class="containerres">
+      <h2 id="research-title">Research</h2>
+        <div class="list-cards" id="research-cards" class="reclass">
+          <article class="glass-list-card" id="research-card-1">
+            <h3 id="research-card-title-1">LLM Architectures 🧠</h3>
+            <p class="muted" id="research-card-venue-1">OwnLab • 2025</p>
+            <p id="research-card-abstract-1">Explores the structural design and optimization of large language models to enhance efficiency, scalability, and performance.
+Focuses on model components, training strategies, and architectural innovations driving next-generation AI systems. <button class="link-btn" data-modal="#abs1" id="research-card-read-abstract-1">Read abstract</button></p>
+            <div class="actions" id="research-card-actions-1">
+              <a href="#" class="btn btn-ghost" id="research-card-pdf-1">PDF</a>
+              <a href="#" class="btn btn-ghost" id="research-card-code-1">Code</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="list-cards" id="research-cards">
+          <article class="glass-list-card" id="research-card-1" class="reclass">
+            <h3 id="research-card-title-1"> Machine Learning Models⚡ </h3>
+            <p class="muted" id="research-card-venue-1">OwnLab • 2025</p>
+            <p id="research-card-abstract-1">Investigates core ML methods and emerging techniques for data-driven decision-making and predictive intelligence.
+Emphasizes algorithmic advancements, applications, and challenges in deploying ML across real-world domains. <button class="link-btn" data-modal="#abs1" id="research-card-read-abstract-1">Read abstract</button></p>
+            <div class="actions" id="research-card-actions-1">
+              <a href="#" class="btn btn-ghost" id="research-card-pdf-1">PDF</a>
+              <a href="#" class="btn btn-ghost" id="research-card-code-1">Code</a>
+            </div>
+          </article>
+        </div>
+
+
+
+
+
+
+    </div>
+  </section>
+
+  <!-- CURRENT LEARNING --------------------------------------->
+  <section id="learning" class="sectionlearn">
+          <h2 id="learning-title">Current Learning</h2>
+     <div class="learn">
+    <!-- <div class="container narrow">
+        <div class="glasslearn" id="about-now-card">
+            <h3 id="about-now-title">DSA 🌟</h3>
+            <ul class="checklist" id="about-now-list">
+              <li id="about-now-learning">Data Structures & Algorithms </li>
+              <li id="about-now-shipping">Time & Space Complexity</li>
+              <li id="about-now-mentoring">Optimized Approach</li>
+            </ul>
+          </div>
+          <div class="glasslearn2" id="about-now-card">
+            <h3 id="about-now-title">LLM and GPT 🌟</h3>
+            <ul class="checklist" id="about-now-list">
+              <li id="about-now-learning">GPT Architecture </li>
+              <li id="about-now-shipping">LLM's DrawBacks</li>
+              <li id="about-now-mentoring">Optimization ways</li>
+            </ul>
+          </div>
+          <div class="glasslearn3" id="about-now-card">
+            <h3 id="about-now-title">Python 🌟</h3>
+            <ul class="checklist" id="about-now-list">
+              <li id="about-now-learning">LangChain Framework </li>
+              <li id="about-now-shipping">Machine Learning Models</li>
+              <li id="about-now-mentoring">Training & Finetuning</li>
+            </ul>
+          </div>
+    </div> -->
+
+
+    <section id="current-learning" class="p-10">
+  
+  <!-- Bubble Float Part (Keep Existing) -->
+  <div class="flex justify-center mb-10">
+    <div id="learning-bubbles">
+      <!-- your bubble float code here -->
+    </div>
+  </div>
+
+  <!-- New Timeline Style -->
+  <div class="timeline max-w-3xl mx-auto">
+    <div class="timeline-item mb-6">
+      <h3 class="text-lg font-semibold">✨July 2025 – Mastering LLM Fine-tuning✨</h3>
+      <p class="text-gray-400">Because I want to build AI models that can specialize for niche real-world tasks.</p>
+    </div>
+    <div class="timeline-item mb-6">
+      <h3 class="text-lg font-semibold">⚡August 2025 – Reinforcement Learning with Agents⚡</h3>
+      <p class="text-gray-400">Learning how multiple AI agents can collaborate and evolve decision-making.</p>
+    </div>
+    <div class="timeline-item">
+      <h3 class="text-lg font-semibold">🌟Now – Exploring Multi-Agent Systems🌟</h3>
+      <p class="text-gray-400">I believe this is the future of autonomous AI — networks of thinking entities.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <canvas id="learningCanvas"></canvas>
+
+
+</div>
+
+  </section>
+
+
+  <!-- EXPERIENCE -------------------------------------------->
+  <section id="experience" class="sectionex">
+    <!-- <div class="containerex">
+        <div class="list-cards" id="experience-cards">
+          <article  class ="classexper" id="experience-card-1">
+
+            <h3 id="experience-card-title-1" class="ilearn">Java Intern @ iLearn Nexus Technology 🏭</h3>
+            <p class="muted" id="experience-card-dates-1">  02/04/2025 - 05/07/2025 • Vishakapatnam</p>
+            <ul id="experience-card-list-1" class="exlist">
+                          <img src="java2.jpg" alt="Project screenshot" loading="lazy" id="java" />
+            <img src="java3.jpg" alt="Project screenshot" loading="lazy" id="java2" />
+
+
+              <li id="experience-card-item-1" class="ex">Developed a Full-stack web application to replace manual visitor logbooks with digital visitor passes.</li>
+              <li id="experience-card-item-2"class="ex">Developed responsive front-end using HTML, CSS, JavaScript, and Bootstrap</li>
+              <li id="experience-card-item-2"class="ex">Design and implemented back-end functionalities using Java, JSP/Servlets, SpringBoot, and MySQL. </li>
+              <li id="experience-card-item-2"class="ex">Integrated secure login, admin dashboard and real-time visitor tracking features. </li>
+              <li id="experience-card-item-2"class="ex">Collaborated in an agile team environment and followed version control using Git & Github.</li>
+            </ul>
+          </article>
+          
+        </div>
+    </div> -->
+
+
+
+      <h2 id="experience-title">Experience</h2>
+
+ <div class="experience-card">
+    <!-- Left side text -->
+    <div class="experience-content">
+      <h2>🚀 Java Intern @ iLearn Nexus Technology</h2>
+      <div class="exp-meta">
+        📍 Vishakapatnam | 📅 Apr 2025 – Jul 2025
+      </div>
+
+      <ul>
+        <li>💻 Developed a Full-Stack Web App replacing manual visitor logbooks.</li>
+        <li>🎨 Built a responsive front-end with HTML, CSS, JavaScript, Bootstrap.</li>
+        <li>⚙️ Designed and implemented back-end using Java, JSP/Servlets, Spring Boot, MySQL.</li>
+        <li>🔐 Integrated secure login, admin dashboard & real-time tracking.</li>
+        <li>🤝 Collaborated in Agile team & used GitHub for version control.</li>
+      </ul>
+
+      <div class="skills">
+        <span class="skill-badge">☕ Java</span>
+        <span class="skill-badge">🍃 Spring Boot</span>
+        <span class="skill-badge">🐬 MySQL</span>
+        <span class="skill-badge">🎨 HTML/CSS/JS</span>
+        <span class="skill-badge">🔧 Git & GitHub</span>
+      </div>
+    </div>
+
+    <!-- Right side image -->
+    <div class="experience-image">
+      <img src="jaava.jpg" alt="Internship Work" class="jaava">
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </section>
+
+  <!-- SKILLS ------------------------------------------------->
+
+
+</head>
+<body>
+  <div class="stars"></div>
+
+  <div class="skills-container">
+    <div class="skills-header">
+      <h1>Skills</h1>
+      <p> ✨ Each skill is a glowing star in my Professional Galaxy ✨</p>
+    </div>
+
+    <div class="skills-orbit">
+      <div class="skill-card">
+        <div class="skill-icon">☕</div>
+        <h3>Java</h3>
+          <p>Strong foundation in OOP, Spring Boot, Multithreading, and APIs.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+          <p>Frontend interactivity with ES6+, DOM manipulation, and async programming.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🌐</div>
+        <h3>Web Dev</h3>
+          <p>HTML, CSS, Bootstrap for responsive and clean UI design.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🐍</div>
+        <h3>Python</h3>
+          <p>Data handling, automation, backend APIs, and scripting.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🧠</div>
+        <h3>Machine Learning</h3>
+          <p>LLMs, AI models, TensorFlow/PyTorch for intelligent solutions.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🗄️</div>
+        <h3>Databases</h3>
+          <p>SQL, MySQL, query optimization, and data structures.</p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- BLOGS -------------------------------------------------->
+  <section id="blogs" class="sectionblog">
+    <div class="containerblogs">
+       <h2 id="blogs-title">Personal Blogs</h2>
+        <div class="grid-3blogs" id="blogs-grid">
+          <article class="card" id="blogs-card-1">
+          <img src="blog1.jpg" alt="Project screenshot" loading="lazy" id="blog1img" />
+
+            <h3 id="blogs-card-title-1">How I Built a RAG App</h3>
+            <p id="blogs-card-description-1">Architecture, embeddings, and pitfalls.</p>
+                        
+
+
+            <a href="https://medium.com/@shivauddav187/how-i-built-private-rag-gpt-ea595ed77da6" class="btn btn-ghost" id="blogs-card-read-1">Read</a>
+          </article>
+          <article class="card" id="blogs-card-2">
+                      <img src="neuraldust.jpg" alt="Project screenshot" loading="lazy" id="blog1img" />
+
+            <h3 id="blogs-card-title-2">Neural Dust: The Future Nobody Is Talking About?</h3>
+            <p id="blogs-card-description-2">What is Neural Dust?</p>
+            <a href="https://medium.com/@shivauddav187/neural-dust-the-future-nobody-is-talking-about-2f55dc6a20ef" class="btn btn-ghost" id="blogs-card-read-2">Read</a>
+          </article>
+          <article class="card" id="blogs-card-3">
+                      <img src="aaiagent.png" alt="Project screenshot" loading="lazy" id="blog1img" />
+
+            <h3 id="blogs-card-title-3">Why the AI AGENTS will be the future?</h3>
+            <p id="blogs-card-description-3">What actually works when users pay.</p>
+            <a href="https://medium.com/@shivauddav187/the-silent-ai-revolution-why-agents-will-be-the-future-of-work-004724a6c9e5" class="btn btn-ghost" id="blogs-card-read-3">Read</a>
+          </article>
+        </div>
+    </div>
+  </section>
+
+  <!-- FOOTER ------------------------------------------------->
+  <!-- <footer class="footer">
+    <div class="container">
+      © <span id="year">2025</span> Goshika
+    </div>
+  </footer> -->
+
+  <!-- Modal: Abstract -->
+  <dialog id="abs1" class="modal">
+    <article class="glass" id="modal-abstract">
+      <header>
+        <h3 id="modal-abstract-title">LLM Encoder and Decoder Architeture</h3>
+        <button class="icon-btn" data-close aria-label="Close" id="modal-abstract-close">✕</button>
+      </header>
+      <p id="modal-abstract-text">Large Language Models (LLMs) are built on the transformer architecture, which processes text in a way that mimics human understanding.
+         The first step is converting words into numbers through tokenization, so that machines can handle them mathematically. 
+         Each token is then embedded into a vector space that captures its meaning, and positional encoding is added to help the model understand word order.
+
+Large Language Models (LLMs) are powered by the transformer architecture, which processes text much like how humans make sense of language. 
+They turn words into numbers, understand context through attention mechanisms, and then generate meaningful responses step by step.<br>
+<br>
+------------<br>
+Key Points : <br>
+------------<br>
+<br>
+🌟 Tokenization: Words are converted into numbers (tokens) so the model can handle them mathematically.<br>
+
+⚡ Embeddings: Each token is mapped into a vector space that carries contextual meaning.<br>
+
+🌟 Positional Encoding: Adds information about the order of words in a sentence.<br>
+
+⚡ Self-Attention: Each word interacts with others to adjust its meaning based on context (e.g., “bank” in different sentences).<br>
+
+🌟 Multi-Head Attention: Looks at multiple relationships in parallel for deeper understanding.<br>
+
+⚡ Feedforward Network: Further refines the processed token representations.<br>
+
+🌟 Decoder Role: Predicts the next word step by step using previous context.<br>
+
+⚡ Linear & Softmax Layers: Select the most probable word from the vocabulary.<br>
+
+🌟⚡ Output Generation: Produces coherent and human-like text as the final result.</p>
+      <footer>
+        <button class="closebtn" data-close id="modal-abstract-close-button">Close</button>
+      </footer>
+    </article>
+  </dialog>
+
+  <!-- Modal: Video -->
+  <dialog id="video1" class="modal">
+    <article class="glass" id="modal-video">
+      <header>
+        <h3 id="modal-video-title">Demo: AI Code Copilot</h3>
+        <button class="icon-btn" data-close aria-label="Close" id="modal-video-close">✕</button>
+      </header>
+      <div class="responsive-video" id="modal-video-content">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Demo video" frameborder="0" allowfullscreen id="modal-video-iframe"></iframe>
+      </div>
+      <footer>
+        <button class="btn btn-ghost" data-close id="modal-video-close-button">Close</button>
+      </footer>
+    </article>
+  </dialog>
+
+ 
+
+
+
+  <section id="collaboration" class="sectionalt">
+      <div class="container" id="collaboration-container">
+        <h2 id="collaboration-title">Collaboration / Build</h2>
+        <p id="collaboration-description">Pitch your idea or ask me to join your build sprint. ✨</p>
+        <form id="collabForm" class="glass form" id="collaboration-form">
+          <label id="collaboration-form-label-name">
+            Name
+            <input type="text" name="name" required id="collaboration-form-input-name" />
+          </label>
+          <label id="collaboration-form-label-email">
+            Email
+            <input type="email" name="email" required id="collaboration-form-input-email" />
+          </label>
+          <label id="collaboration-form-label-message">
+            Idea / Proposal
+            <textarea name="message" rows="5" required id="collaboration-form-input-message"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary glow" id="collaboration-form-submit">Propose Collaboration</button>
+          <p class="form-note" id="collaboration-form-note">No backend configured — this demo validates & shows a toast.</p>
+        </form>
+      </div>
+    </section>
+
+<section id="mentorship" class="sectionmentor">
+      <div class="containernarrow" id="mentorship-container">
+        <h2 id="mentorship-title">Mentorship</h2>
+
+        <div class="glassmentor" id="skills-ml-ai-card">
+            <p id="skills-ml-ai-list">
+            <p id="mentorship-description" class="mentortext"> 
+                       <div class="card-icon1">📌</div>
+              🌟🌟🌟 <br>
+              <strong>I Mentor on :</strong><br>
+              <br>
+              🧩 LinkedIn Optimizing<br>
+              🧩 AI Concepts [Architecture "Deep Insight" , Machine Learning Models  ]<br>
+              🧩 Networking Concepts<br>
+              🧩 Computer Science Concepts<br>
+              <br>
+
+
+              
+              
+              
+              
+              🌟🌟🌟</p>
+            </p>
+       
+          </div>
+          <article class="glasscard">
+        <div class="card-icon">🎯</div>
+        <h3>Career Sprint</h3>
+        <p>CV revamp, mock interviews, Discuss Technical stuff.</p>
+        <ul>
+          <li>2 × 60 min Zoom</li>
+          <li>Personalised roadmap</li>
+          <li>30-day async Slack</li>
+        </ul>
+     </article>
+
+
+
+
+
+     <blockquote class="testimonial">
+      <p>The First & Best Proud <strong>Moment</strong> & <strong>Comment</strong> 😎 :</p>
+      <p>“Uddav Bro helped me to Understand Complex topics in Very simpler Way and Student Standard level. The 1:1 Online Meeting was Really Great, knowledge Gaining”</p>
+      <cite>— Ajay, 2024 mentee</cite>
+    </blockquote>
+
+
+
+        
+        <a href="#" class="butonmentor" id="mentorship-book-session">Book a Session</a>
+      </div>
+    </section>
+
+
+      <section id="contact" class="sectioncon">
+      <div class="containern" id="contact-container">
+        <h2 id="contact-title">Contact</h2>
+      <form id="contactForm" class="glass form" id="contact-form">
+        <label id="contact-form-label-name">
+          Your Name
+          <input type="text" name="name" required id="contact-form-input-name" />
+        </label>
+        <label id="contact-form-label-email">
+          Your Email
+          <input type="email" name="email" required id="contact-form-input-email" />
+        </label>
+        <label id="contact-form-label-message">
+          Message
+          <textarea name="message" rows="5" required id="contact-form-input-message"></textarea>
+        </label>
+
+        <!-- <form action="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CllgCJNsMMFzGVmBvGMskRCVtkWKklwFNhGPJpcDDhBMdDvCqgHsjGmtNsmgDztMqzMshnkHvDV" method="POST">
+  <input type="submit" value="Submit">
+</form> -->
+        <!-- <button type="submit" class="btn btn-secondary" id="contact-form-submit">Send Message</button> -->
+
+        <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CllgCJNsMMFzGVmBvGMskRCVtkWKklwFNhGPJpcDDhBMdDvCqgHsjGmtNsmgDztMqzMshnkHvDV" class="btnsentc" id="contact-form-submit" >Send Message</a>
+
+        <p class="form-note" id="contact-form-note">Tip: connect to Formspree/Resend later.</p>
+      </form>
+      </div>
+    </section>
+
+
+     <footer class="site-footer">
+    <div class="containerfoter" id="footer-container">
+      <p id="footer-text">© <span id="year"></span> @uddav goshika all rights Reserved. Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="index.js" defer></script>
+
+
+ <!-- 1. sprinkle container -->
+ 
+
+  <!-- 2. the sprinkle logic -->
+  <!-- <script>
+  (() => {
+    const layer = document.getElementById('sprinkle-layer');
+    const colors = ['#ff9aa2','#ffb7b2','#ffdac1','#e2f0cb','#b5ead7','#c7ceea'];
+    let last = 0;
+    document.addEventListener('mousemove', e => {
+      if (performance.now() - last < 40) return;
+      last = performance.now();
+      const s = document.createElement('span');
+      s.className = 'sprinkle';
+      s.style.left = e.clientX + 'px';
+      s.style.top  = e.clientY + 'px';
+      s.style.background = colors[Math.floor(Math.random()*colors.length)];
+      layer.appendChild(s);
+      s.addEventListener('animationend', () => s.remove());
+    });
+  })();
+  </script> -->
+<!-- 
+<script>
+
+(() => {
+  const layer = document.getElementById('sprinkle-layer');
+  if (!layer) return;
+
+  const colors = ['#87CEEB','#FFC0CB','#ffbe0b','#8338ec','#3a86ff','#06ffa5' ,"#FFD700",
+  "#FF8C00",
+  "#FF4500",
+  "#FB68EE",
+  "#FF69B4",
+  "#00CED1"];
+
+  let last = 0;
+  document.addEventListener('mousemove', e => {
+    const now = performance.now();
+    
+    if (now - last < 10) return;
+    last = now;
+
+    
+    for (let i = 0; i < 6; i++) {
+      const dot = document.createElement('span');
+      dot.className = 'sprinkle';
+      dot.style.left = e.clientX + (Math.random()-0.5)*20 + 'px';
+      dot.style.top  = e.clientY + (Math.random()-0.5)*20 + 'px';
+      
+      dot.style.width = dot.style.height = (4 + Math.random()*6) + 'px';
+      dot.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
+      layer.appendChild(dot);
+      dot.addEventListener('animationend', () => dot.remove());
+    }
+  });
+})();
+</script> -->
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+var typed = new Typed("#typed-text", {
+  strings: [
+    "Passionate to Become an AI Engineer...⚡ ",
+    "Generative AI Enthusiast 🤖",
+    "Startup Dreamer & Doer.... 💡"
+  ],
+  typeSpeed: 50,
+  backSpeed: 30,
+  loop: true
+});
+</script>
+
+
+
+
+
+
+<script>
+
+  
+(() => {
+  const layer = document.getElementById('sprinkle-layer');
+  if (!layer) return;
+
+  const colors = ['#ff006e','#fb5607','#ffbe0b','#8338ec','#3a86ff','#06ffa5' ,'#FF0000'];
+  const bursts = 12;              // stars in each burst
+  const life   = 1200;             // ms until they vanish
+  const speed  = 100;              // px / second
+
+  let last = 0;
+  document.addEventListener('mousemove', e => {
+    const now = performance.now();
+    if (now - last < 60) return;   // throttle
+    last = now;
+
+    for (let i = 0; i < bursts; i++) {
+      const star = document.createElement('span');
+      star.innerHTML = '★';       // star symbol
+      star.style.position = 'absolute';
+      star.style.left = e.clientX + 'px';
+      star.style.top  = e.clientY + 'px';
+      star.style.color = colors[Math.floor(Math.random()*colors.length)];
+      star.style.fontSize = (6 + Math.random()*6) + 'px';
+      star.style.pointerEvents = 'none';
+      star.style.zIndex = 9999;
+      star.style.transform = 'translate(-50%,-50%)';
+
+      // random outward direction
+      const angle = Math.random()*2*Math.PI;
+      const dx = Math.cos(angle) * speed;
+      const dy = Math.sin(angle) * speed;
+      let x = 0, y = 0;
+      const start = now;
+
+      const tick = () => {
+        const t = (performance.now() - start) / 1000; // seconds
+        if (t * 1000 > life) { star.remove(); return; }
+
+        x += dx * (1/60);   // crude 60 fps step
+        y += dy * (1/60);
+
+        star.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
+        star.style.opacity = 1 - t*1000/life; // fade out
+        requestAnimationFrame(tick);
+      };
+      layer.appendChild(star);
+      requestAnimationFrame(tick);
+    }
+  });
+})();
+
+const canvas = document.getElementById("learningCanvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const mouse = { x: null, y: null, radius: 150 };
+let prevMouse = { x: null, y: null };
+
+window.addEventListener("mousemove", e => {
+  mouse.x = e.x;
+  mouse.y = e.y;
+});
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  init();
+});
+
+class Bubble {
+  constructor(x, y, radius, text, colors) {
+    this.x = x;
+    this.y = y;
+    this.radius = radius;
+    this.text = text;
+    this.colors = colors;
+    this.dx = (Math.random() - 0.5) * 0.8;
+    this.dy = (Math.random() - 0.5) * 0.8;
+  }
+
+  draw() {
+    const gradient = ctx.createRadialGradient(
+      this.x, this.y, this.radius * 0.2,
+      this.x, this.y, this.radius
+    );
+    gradient.addColorStop(0, this.colors[0]);
+    gradient.addColorStop(1, this.colors[1]);
+
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+    ctx.fillStyle = gradient;
+    ctx.shadowBlur = 20;
+    ctx.shadowColor = this.colors[1];
+    ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.closePath();
+
+    ctx.fillStyle = "#fff";
+    ctx.font = `${this.radius / 3}px Poppins`;
+    ctx.textAlign = "center";
+    ctx.fillText(this.text, this.x, this.y + 5);
+  }
+
+  update(bubbles) {
+    this.x += this.dx;
+    this.y += this.dy;
+
+    // Bounce off canvas borders
+    if (this.x + this.radius > canvas.width) {
+      this.x = canvas.width - this.radius;
+      this.dx *= -1;
+    } else if (this.x - this.radius < 0) {
+      this.x = this.radius;
+      this.dx *= -1;
+    }
+    if (this.y + this.radius > canvas.height) {
+      this.y = canvas.height - this.radius;
+      this.dy *= -1;
+    } else if (this.y - this.radius < 0) {
+      this.y = this.radius;
+      this.dy *= -1;
+    }
+
+    // Gentle random drift
+    this.dx += (Math.random() - 0.5) * 0.01;
+    this.dy += (Math.random() - 0.5) * 0.01;
+
+    // --- Mouse push when cursor touches bubble border ---
+ 
+
+
+
+ if (mouse.x !== null && mouse.y !== null && prevMouse.x !== null) {
+    let dx = mouse.x - this.x;
+    let dy = mouse.y - this.y;
+    let dist = Math.sqrt(dx * dx + dy * dy);
+
+    // Now: allow push inside bubble + 30px around it
+    if (dist < this.radius + 30) {
+      let vx = mouse.x - prevMouse.x;
+      let vy = mouse.y - prevMouse.y;
+
+      // Stronger push when cursor is closer
+      let force = (1 - dist / (this.radius + 30)) * 0.5;
+      this.dx += vx * force;
+      this.dy += vy * force;
+    }
+  }
+
+
+
+    // --- Bubble to Bubble Collisions ---
+    for (let i = 0; i < bubbles.length; i++) {
+      const other = bubbles[i];
+      if (this !== other) {
+        let dx = other.x - this.x;
+        let dy = other.y - this.y;
+        let dist = Math.sqrt(dx * dx + dy * dy);
+        let minDist = this.radius + other.radius;
+
+        if (dist < minDist) {
+          // resolve overlap
+          let overlap = 0.5 * (minDist - dist);
+          let angle = Math.atan2(dy, dx);
+
+          this.x -= overlap * Math.cos(angle);
+          this.y -= overlap * Math.sin(angle);
+          other.x += overlap * Math.cos(angle);
+          other.y += overlap * Math.sin(angle);
+
+          // simple elastic collision (swap velocities along line of centers)
+          let nx = dx / dist;
+          let ny = dy / dist;
+          let p = 2 * (this.dx * nx + this.dy * ny - other.dx * nx - other.dy * ny) / 2;
+
+          this.dx -= p * nx;
+          this.dy -= p * ny;
+          other.dx += p * nx;
+          other.dy += p * ny;
+        }
+      }
+    }
+
+    // Friction
+    this.dx *= 0.99;
+    this.dy *= 0.99;
+
+    this.draw();
+
+    // Chains (optional)
+    for (let i = 0; i < bubbles.length; i++) {
+      const other = bubbles[i];
+      if (this !== other) {
+        let dist = Math.hypot(this.x - other.x, this.y - other.y);
+        if (dist < 280) {
+          ctx.beginPath();
+          ctx.setLineDash([4, 6]);
+          ctx.moveTo(this.x, this.y);
+          ctx.lineTo(other.x, other.y);
+          ctx.strokeStyle = "rgba(200,255,255,0.2)";
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.closePath();
+        }
+      }
+    }
+  }
+}
+
+// Learning topics
+const topics = [
+  { text: "DSA", colors: ["#ff6f61", "#ffcc70"] },
+  { text: "Complexity", colors: ["#24c6dc", "#5433ff"] },
+  { text: "Optimize", colors: ["gray", "#FF851B"] },
+  { text: "LLMs 🤖", colors: ["#ff9a9e", "#fad0c4"] },
+  { text: "GPT", colors: ["#00f2fe", "#4facfe"] },
+  { text: "Python 🐍", colors: ["#a18cd1", "#fbc2eb"] },
+  { text: "LangChain", colors: ["#43e97b", "#38f9d7"] },
+  { text: "Finetune", colors: ["#fa709a", "#fee140"] }
+];
+
+let bubbles = [];
+function init() {
+  bubbles = [];
+  for (let i = 0; i < topics.length; i++) {
+    let x = Math.random() * (canvas.width - 200) + 100;
+    let y = Math.random() * (canvas.height - 200) + 100;
+    let radius = 60;
+    bubbles.push(new Bubble(x, y, radius, topics[i].text, topics[i].colors));
+  }
+}
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  bubbles.forEach(bubble => bubble.update(bubbles));
+  requestAnimationFrame(animate);
+
+  prevMouse.x = mouse.x;
+  prevMouse.y = mouse.y;
+}
+
+init();
+animate();
+
+
+
+
+
+
+
+
+/* Animate Skill Progress Bars when visible */
+function animateSkills() {
+  document.querySelectorAll(".skill-card").forEach((card, idx) => {
+    let progress = document.createElement("div");
+    progress.className = "skill-progress";
+    let fill = document.createElement("div");
+    fill.className = "skill-fill";
+    fill.style.width = "0%";
+    progress.appendChild(fill);
+    card.appendChild(progress);
+
+    // different skill levels
+    const levels = [90, 80, 75, 85, 70, 80]; // Java, JS, Web, Python, ML, DB
+    let level = levels[idx] || 70;
+
+    // animate when card enters view
+    let observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          fill.style.width = level + "%";
+          observer.unobserve(card);
+        }
+      });
+    }, { threshold: 0.5 });
+    observer.observe(card);
+  });
+}
+document.addEventListener("DOMContentLoaded", animateSkills);
+
+
+
+
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
